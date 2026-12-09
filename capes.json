@@ -1,1 +1,7 @@
-
+{
+  "name": "HECMAX CAPE STORE",
+  "capes": [
+    { "name": "Blue flame", "author": "me", "file": "blue_flame.png" },
+    { "name": "Spinning star", "author": "me", "file": "capes/star.png", "frametime": 3 }
+  ]
+}
