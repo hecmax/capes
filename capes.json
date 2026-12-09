@@ -1,7 +1,8 @@
 {
   "name": "HECMAX CAPE STORE",
   "capes": [
-    { "name": "Blue flame", "author": "me", "file": "blue_flame.png" },
-    { "name": "Spinning star", "author": "me", "file": "capes/star.png", "frametime": 3 }
+    { "name": "Lunar Car", "author": "hecmax", "file": "Lunar Car.gif" },
+    { "name": "ThirtyVirus Code Red", "author": "me", "file": "ThirtyVirus Code Red.gif" },
+    { "name": "Moonlight Trail Cape", "author": "me", "file": "Moonlight Trail Cape.png" }
   ]
 }
