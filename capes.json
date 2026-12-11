@@ -3,6 +3,15 @@
   "capes": [
     { "name": "Lunar Car", "author": "hecmax", "file": "Lunar Car.gif" },
     { "name": "ThirtyVirus Code Red", "author": "me", "file": "ThirtyVirus Code Red.gif" },
-    { "name": "Moonlight Trail Cape", "author": "me", "file": "Moonlight Trail Cape.png" }
+    { "name": "Moonlight Trail Cape", "author": "me", "file": "Moonlight Trail Cape.png" },
+    { "name": "Cobalt Cape Reminted", "author": "me", "file": "Cobalt Cape Reminted.png" },
+    { "name": "static color", "author": "me", "file": "static color 2.gif" },
+    { "name": "All of capes", "author": "me", "file": "All of capes.gif" },
+    { "name": "Computer", "author": "me", "file": "Computer.png" },
+    { "name": "rainbow stud", "author": "me", "file": "omg rainbowstud.gif" },
+    { "name": "Glitch Void", "author": "me", "file": "GlichVoid.gif" },
+    { "name": "Rainbow Virus", "author": "me", "file": "RainbowVirus.gif" },
+    { "name": "Lazuli Developer", "author": "me", "file": "Lazuli Developer.png" },
+    { "name": "Minecon Cape", "author": "me", "file": "ByJoes Minecon Cape.png" }
   ]
 }
